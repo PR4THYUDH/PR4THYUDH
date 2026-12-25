@@ -49,6 +49,20 @@ location  : Kerala, India
 
 ## `>` Toolkit
 
+**Security**
+
+<p>
+  <img src="https://img.shields.io/badge/Kali_Linux-0d1117?style=flat-square&amp;logo=kalilinux&amp;logoColor=39d353" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Burp_Suite-0d1117?style=flat-square&amp;logo=burpsuite&amp;logoColor=39d353" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Metasploit-0d1117?style=flat-square&amp;logo=metasploit&amp;logoColor=39d353" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/Nmap-0d1117?style=flat-square" alt="Nmap" />
+  <img src="https://img.shields.io/badge/WSL-0d1117?style=flat-square&amp;logo=linux&amp;logoColor=39d353" alt="WSL" />
+  <img src="https://img.shields.io/badge/Google_Dorking-0d1117?style=flat-square&amp;logo=google&amp;logoColor=39d353" alt="Google Dorking" />
+  <img src="https://img.shields.io/badge/AI_in_Cybersecurity-0d1117?style=flat-square" alt="AI in Cybersecurity" />
+</p>
+
+**Development & systems**
+
 <p>
   <img src="https://img.shields.io/badge/Linux-0d1117?style=flat-square&amp;logo=linux&amp;logoColor=39d353" alt="Linux" />
   <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&amp;logo=python&amp;logoColor=39d353" alt="Python" />
