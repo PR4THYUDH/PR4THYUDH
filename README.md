@@ -28,6 +28,14 @@ location  : Kerala, India
 - Approval-gated workflow from program scope to reproducible report
 - Includes an offline scope-check helper with regression tests
 
+## `>` Development projects
+
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **[FinSight (Expense Tracker)](https://github.com/PR4THYUDH/Expense-Tracker)** | Tracks expenses and budgets with interactive charts, plus Claude-powered receipt scanning and spending questions | Python, Django, Pandas, Plotly, Claude API |
+| **[Movie Insight Builder](https://github.com/PR4THYUDH/Movie_Insight_Builder)** | Looks up a film by IMDb ID and shows its details with a rating-based sentiment label | Angular, Node.js, Express, OMDb API |
+| **[Eye-Mate](https://github.com/PR4THYUDH/Eye-Mate)** | Academic project that helps blind users detect objects using a phone | Java (Android), Python, MySQL |
+
 ## `>` Education
 
 | Degree | Institution | Status |
