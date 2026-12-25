@@ -35,8 +35,8 @@
 ## Education and training
 
 <p align="center">
-  <img src="./assets/education.svg" width="400" alt="Education: MCA at Sreenarayana Guru Open University (SGOU), in progress; BCA at CAS, IHRD Calicut, 2025. Currently practising web security, systems, scripting and offensive methodology" />
-  <img src="./assets/training.svg" width="400" alt="Training: Pre Security (TryHackMe, 2025), Introduction to Cyber Security (Cisco, 2025), Foundations of Cyber Security (upGrad, 2025), Engineering with Python (ICFOSS, 2025), cybersecurity job simulations (Forage, 2024)" />
+  <img src="./assets/education.svg" width="400" alt="Education: MCA at Sreenarayana Guru Open University (SGOU), in progress; BCA at CAS, IHRD Calicut, 2025. OCSP course topics: networking, network, web, API, Android and Active Directory pentesting, AI security, prompt injection and SOC operations" />
+  <img src="./assets/training.svg" width="400" alt="Training: Offenso Certified Security Professional (OCSP, Offenso Hackers Academy, in progress), Pre Security (TryHackMe, 2025), Introduction to Cyber Security (Cisco, 2025), Foundations of Cyber Security (upGrad, 2025), Engineering with Python (ICFOSS, 2025), cybersecurity job simulations (Forage, 2024)" />
 </p>
 
 ---
