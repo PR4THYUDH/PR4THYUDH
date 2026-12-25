@@ -3,11 +3,17 @@
 </p>
 
 <p align="center">
-  <a href="https://bugcrowd.com/h/pr47hyudh"><img src="./assets/link-bugcrowd.svg" width="128" alt="Bugcrowd profile" /></a>
-  <a href="https://app.intigriti.com/researcher/profile/pr47hyudh"><img src="./assets/link-intigriti.svg" width="128" alt="Intigriti profile" /></a>
   <a href="https://linkedin.com/in/prathyudh"><img src="./assets/link-linkedin.svg" width="128" alt="LinkedIn" /></a>
   <a href="mailto:prathyudhpremap@gmail.com"><img src="./assets/link-email.svg" width="128" alt="Email" /></a>
   <a href="https://github.com/PR4THYUDH?tab=repositories"><img src="./assets/link-repositories.svg" width="128" alt="Repositories" /></a>
+</p>
+
+## Bug bounty profiles
+
+<p align="center">
+  <a href="https://bugcrowd.com/h/pr47hyudh"><img src="./assets/bounty-bugcrowd.svg" width="264" alt="Bugcrowd: pr47hyudh" /></a>
+  <a href="https://app.intigriti.com/researcher/profile/pr47hyudh"><img src="./assets/bounty-intigriti.svg" width="264" alt="Intigriti: pr47hyudh" /></a>
+  <a href="https://yeswehack.com/hunters/pr47hyudh"><img src="./assets/bounty-yeswehack.svg" width="264" alt="YesWeHack: pr47hyudh" /></a>
 </p>
 
 ## Projects
