@@ -1,81 +1,68 @@
+<h1 align="center">Prathyudh Prem</h1>
+
 <p align="center">
-  <a href="https://pr4thyudh.github.io/PR4THYUDH/">
-  <img src="./assets/offensive-security-banner.svg" width="100%" alt="Prathyudh Prem — cybersecurity learner, aspiring offensive security practitioner. A cyan three-dimensional security core floats above a dark isometric grid." />
-  </a>
+  <strong>Aspiring Offensive Security Practitioner</strong><br />
+  Web &amp; API security &nbsp;·&nbsp; Bug bounty methodology &nbsp;·&nbsp; Security tooling
 </p>
 
 <p align="center">
-  <a href="https://pr4thyudh.github.io/PR4THYUDH/"><strong>ENTER THE INTERACTIVE PROFILE ↗</strong></a><br />
-  <sub>Rotate the 3D core · Explore my learning focus · Try the profile terminal</sub>
+  <a href="https://linkedin.com/in/prathyudh"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&amp;logo=linkedin&amp;logoColor=39d353" alt="LinkedIn" /></a>
+  <a href="mailto:prathyudhpremap@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&amp;logo=gmail&amp;logoColor=39d353" alt="Email" /></a>
+  <a href="https://github.com/PR4THYUDH?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0d1117?style=for-the-badge&amp;logo=github&amp;logoColor=39d353" alt="Repositories" /></a>
 </p>
 
-<p align="center">
-  <strong>Understand the system. Question the assumptions. Learn how to secure it.</strong>
-</p>
+```console
+pr4thyudh@github:~$ cat status.txt
+role      : BCA graduate (2025), learning offensive security
+focus     : web application security, networking, Linux
+building  : Bug Bounty Veyrix
+scripting : Python, JavaScript
+location  : Kerala, India
+```
 
-<p align="center">
-  <a href="https://github.com/PR4THYUDH?tab=repositories">Explore my repositories</a>
-  &nbsp; · &nbsp;
-  <a href="https://linkedin.com/in/prathyudh">LinkedIn</a>
-  &nbsp; · &nbsp;
-  <a href="mailto:prathyudhpremap@gmail.com">Email</a>
-</p>
+## `>` Featured: Bug Bounty Veyrix
 
----
+**[Bug Bounty Veyrix](https://github.com/PR4THYUDH/bug-bounty-veyrix)** is my authorization-first Agent Skills suite for security testing with Claude Code, OpenCode and Codex.
 
-### 01 / About me
+- Seven agent skills covering **web, API, Android, iOS and cloud** testing
+- Approval-gated workflow from program scope to reproducible report
+- Includes an offline scope-check helper with regression tests
 
-I'm **Prathyudh Prem**, a BCA graduate learning cybersecurity and working toward the **offensive side of security**.
+## `>` Training & certifications
 
-I learned programming to support that goal: to understand how applications work, read the logic behind them, and build tools that help me investigate security questions. My development projects are part of that foundation.
-
-I'm still learning. This profile is a place to share that progress through code, practical experiments, and clear explanations.
-
-### 02 / The direction I'm building toward
-
-<details open>
-<summary><strong>Explore my offensive-security learning focus</strong></summary>
-
-| Focus | What I want to understand and practise |
+| Completed | Provider |
 | :--- | :--- |
-| **Web application security** | How requests, authentication, access control, and input handling can go wrong. |
-| **Systems & networking** | The operating-system and network fundamentals behind an application's behaviour. |
-| **Security scripting** | Using programming to automate repeatable tasks and make sense of results. |
-| **Offensive methodology** | Moving from observation to a testable hypothesis, then documenting impact and remediation. |
+| Pre Security (2025) | TryHackMe |
+| Introduction to Cyber Security (2025) | Cisco |
+| Foundations of Cyber Security (2025) | upGrad |
+| Engineering with Python, 30 hours (2025) | ICFOSS |
+| Cybersecurity job simulations (2024) | Forage: ANZ, Commonwealth Bank, Mastercard, Tata |
 
-</details>
+## `>` Learning roadmap
 
-> My practice belongs in my own environments, purpose-built labs, and systems where I have explicit permission to test.
+| Area | What I'm practising |
+| :--- | :--- |
+| **Web application security** | Authentication, access control and input handling |
+| **Systems & networking** | The OS and network fundamentals behind application behaviour |
+| **Security scripting** | Automating repeatable tasks and making sense of results |
+| **Offensive methodology** | Hypothesis, test, evidence, remediation |
 
-### 03 / Programming foundation
-
-<details>
-<summary><strong>Open my programming toolkit</strong></summary>
-
-These are the technologies behind my existing development work:
+## `>` Toolkit
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-101923?style=flat-square&amp;logo=javascript&amp;logoColor=67E8F9" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-101923?style=flat-square&amp;logo=nodedotjs&amp;logoColor=67E8F9" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-101923?style=flat-square&amp;logo=express&amp;logoColor=67E8F9" alt="Express" />
-  <img src="https://img.shields.io/badge/Angular-101923?style=flat-square&amp;logo=angular&amp;logoColor=67E8F9" alt="Angular" />
-  <img src="https://img.shields.io/badge/MongoDB-101923?style=flat-square&amp;logo=mongodb&amp;logoColor=67E8F9" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/HTML_%26_CSS-101923?style=flat-square&amp;logo=html5&amp;logoColor=67E8F9" alt="HTML and CSS" />
-  <img src="https://img.shields.io/badge/Git-101923?style=flat-square&amp;logo=git&amp;logoColor=67E8F9" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-0d1117?style=flat-square&amp;logo=linux&amp;logoColor=39d353" alt="Linux" />
+  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&amp;logo=python&amp;logoColor=39d353" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&amp;logo=javascript&amp;logoColor=39d353" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-0d1117?style=flat-square&amp;logo=nodedotjs&amp;logoColor=39d353" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Django-0d1117?style=flat-square&amp;logo=django&amp;logoColor=39d353" alt="Django" />
+  <img src="https://img.shields.io/badge/Angular-0d1117?style=flat-square&amp;logo=angular&amp;logoColor=39d353" alt="Angular" />
+  <img src="https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&amp;logo=mongodb&amp;logoColor=39d353" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MySQL-0d1117?style=flat-square&amp;logo=mysql&amp;logoColor=39d353" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&amp;logo=git&amp;logoColor=39d353" alt="Git" />
 </p>
-
-Building applications gives me a useful starting point for understanding their attack surface—from browser interactions and backend routes to database operations.
-
-</details>
-
-### 04 / What I aim to share next
-
-- **Lab notes** that explain what I tried, what happened, and what I learned.
-- **Small security scripts** with a clear purpose, usage instructions, and limitations.
-- **Application security experiments** that connect a weakness with its cause and a possible fix.
 
 ---
 
 <p align="center">
-  <sub>PR4THYUDH &nbsp; / &nbsp; LEARN · BUILD · TEST · DOCUMENT</sub>
+  <sub>I test only my own environments, purpose-built labs, and systems I have explicit permission to test.</sub>
 </p>
