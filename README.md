@@ -13,7 +13,7 @@
 
 ```console
 pr4thyudh@github:~$ cat status.txt
-role      : BCA graduate (2025), learning offensive security
+role      : MCA student, learning offensive security
 focus     : web application security, networking, Linux
 building  : Bug Bounty Veyrix
 scripting : Python, JavaScript
@@ -27,6 +27,13 @@ location  : Kerala, India
 - Seven agent skills covering **web, API, Android, iOS and cloud** testing
 - Approval-gated workflow from program scope to reproducible report
 - Includes an offline scope-check helper with regression tests
+
+## `>` Education
+
+| Degree | Institution | Status |
+| :--- | :--- | :--- |
+| Master of Computer Applications (MCA) | Sreenarayana Guru Open University (SGOU) | Currently pursuing |
+| Bachelor of Computer Applications (BCA) | CAS, IHRD Calicut | Completed 2025 |
 
 ## `>` Training & certifications
 
