@@ -20,6 +20,7 @@
 
 <p align="center">
   <a href="https://github.com/PR4THYUDH/bug-bounty-veyrix"><img src="./assets/card-veyrix.svg" width="400" alt="Bug Bounty Veyrix: authorization-first Agent Skills suite with 7 skills for web, API, Android, iOS and cloud security testing" /></a>
+  <img src="./assets/card-authzhunter.svg" width="400" alt="AuthzHunter (in development): Python tool that tests APIs for broken access control by comparing what different users can see. Python, httpx, Flask, OWASP API Top 10" />
   <a href="https://github.com/PR4THYUDH/Expense-Tracker"><img src="./assets/card-finsight.svg" width="400" alt="FinSight (Expense Tracker): expense and budget tracking with charts and Claude-powered receipt scanning. Python, Django, Pandas, Plotly, Claude API" /></a>
   <a href="https://github.com/PR4THYUDH/Movie_Insight_Builder"><img src="./assets/card-movie.svg" width="400" alt="Movie Insight Builder: film lookup by IMDb ID with a rating-based sentiment label. Angular, Node.js, Express, OMDb API" /></a>
   <a href="https://github.com/PR4THYUDH/Eye-Mate"><img src="./assets/card-eyemate.svg" width="400" alt="Eye-Mate: academic project that helps blind users detect objects using a phone. Java (Android), Python, MySQL" /></a>
