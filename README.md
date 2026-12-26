@@ -28,8 +28,8 @@
 ## Skills
 
 <p align="center">
-  <img src="./assets/skills-security.svg" width="400" alt="Security: Kali Linux, Burp Suite, Metasploit, Nmap, Google Dorking, AI in Cybersecurity, WSL, Linux" />
-  <img src="./assets/skills-development.svg" width="400" alt="Development: Python, JavaScript, Django, Angular, Node.js, MongoDB, MySQL, Git" />
+  <img src="./assets/skills-security.svg" width="400" alt="Security: Kali Linux, Burp Suite, Metasploit, Nmap, Nessus, FFUF, Google Dorking, AI in Cybersecurity, WSL" />
+  <img src="./assets/skills-development.svg" width="400" alt="Development and systems: Python, JavaScript, Django, Angular, Node.js, MongoDB, MySQL, Git, Linux" />
 </p>
 
 ## Education and training
