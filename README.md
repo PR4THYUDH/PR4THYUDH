@@ -29,15 +29,22 @@
 ## Skills
 
 <p align="center">
-  <img src="./assets/skills-security.svg" width="400" alt="Security: Kali Linux, Burp Suite, Metasploit, Nmap, Nessus, FFUF, Wireshark, Exploit-DB, Aircrack-ng, Google Dorking, AI in Cybersecurity, WSL" />
+  <img src="./assets/skills-security.svg" width="400" alt="Security skills: web, API, network and Android pentesting, Active Directory, SOC and SIEM, prompt injection, AI in Cybersecurity, Google Dorking, networking, Microsoft Server, containers" />
   <img src="./assets/skills-development.svg" width="400" alt="Development and systems: Python, JavaScript, TypeScript, Django, Angular, Node.js, Express, REST APIs, MongoDB, MySQL, Git, Linux" />
+</p>
+
+## Security tools
+
+<p align="center">
+  <img src="./assets/tools-scanning.svg" width="400" alt="Scanning and analysis tools: Nmap, Nessus, FFUF, Wireshark, Aircrack-ng" />
+  <img src="./assets/tools-testing.svg" width="400" alt="Testing tools and platforms: Burp Suite, Metasploit, Exploit-DB, Kali Linux, WSL" />
 </p>
 
 ## Education and training
 
 <p align="center">
-  <img src="./assets/education.svg" width="400" alt="Education: MCA at Sreenarayana Guru Open University (SGOU), in progress; BCA at CAS, IHRD Calicut, 2025. OCSP course topics: networking, containers, Microsoft Server, network, web, API, Android and Active Directory pentesting, prompt injection, SOC and SIEM" />
-  <img src="./assets/training.svg" width="400" alt="Training: Offenso Certified Security Professional (OCSP, Offenso Hackers Academy, in progress), Pre Security (TryHackMe, 2025), Introduction to Cyber Security (Cisco, 2025), Foundations of Cyber Security (upGrad, 2025), Engineering with Python (ICFOSS, 2025), cybersecurity job simulations (Forage, 2024)" />
+  <img src="./assets/education.svg" width="400" alt="Education and courses: MCA at Sreenarayana Guru Open University (SGOU), in progress; Offenso Certified Security Professional (OCSP), Offenso Hackers Academy, in progress; Engineering with Python, ICFOSS, 2025; BCA at CAS, IHRD Calicut, 2025" />
+  <img src="./assets/training.svg" width="400" alt="Cybersecurity training: Pre Security (TryHackMe, 2025), Introduction to Cyber Security (Cisco, 2025), Foundations of Cyber Security (upGrad, 2025), cybersecurity job simulations (Forage, 2024)" />
 </p>
 
 ---
